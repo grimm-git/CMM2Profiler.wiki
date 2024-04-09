@@ -6,7 +6,7 @@ The CMM2Profiler is a small programm that reads profiler logs from the CMM2 comp
 
 It is written in Java and requires a JRE 17 or higher. All other dependencies are included in the zip
 
-Download: [CMM2Profiler.zip](https://github.com/grimm-git/CMM2Profiler/files/14908848/CMM2Profiler.zip)
+Download: [CMM2Profiler.zip](https://github.com/grimm-git/CMM2Profiler/files/14921515/CMM2Profiler.zip)
 
 This project is in the very beginning and I don't know where it will end. In the current stage very basic analysis' could be done. If you have ideas how the data could be interpreted, please let me know.
 
