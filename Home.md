@@ -9,7 +9,7 @@ Since then I spent some time to program small games in BASIC. Below you will fin
 
 My biggest reward would be, if one of you get inspired for own projects by my work.
 
-### [CMM2 Profiler](https://github.com/grimm-git/cmm2profiler/wiki/CMM2Profiler)
+### [CMM2 Profiler](https://github.com/grimm-git/CMM2Profiler/wiki/CMM2%E2%80%90Profiler)
 <img width="240" alt="CMM2 Profiler" src="https://github.com/grimm-git/CMM2Profiler/assets/145220882/b8c43c94-4e96-478c-97a0-3612c3b10f48" />
 
 A performance analyzing tool for CMM2 Basic Programs (MMBasic) using the original source code and a profiler log which was recorded on an CMM2 computer. It is the key to find bottlenecks and time killers which are bad for the performance of the program.
