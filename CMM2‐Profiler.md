@@ -35,7 +35,8 @@ To start a session, just open the profiler log or the main file of your source w
 # Download
 CMM2 Profiler is written in Java and requires a JRE 17 or higher. All other dependencies are included in the zip
 
-Download: [CMM2Profiler.zip](https://github.com/user-attachments/files/25150977/CMM2Profiler.zip)
+Download: [CMM2Profiler_0.4.zip](https://github.com/user-attachments/files/25150986/CMM2Profiler_0.4.zip)
 
 Unpack the archive in a convenient location. You will find the batch file to start in the folder "\bin".
+
 
