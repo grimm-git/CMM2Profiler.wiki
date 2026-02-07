@@ -32,7 +32,7 @@ To start a session, just open the profiler log or the main file of your source w
 
 <img width="1181" alt="CMM2Profiler_Main" src="https://github.com/user-attachments/assets/a07ec356-92e4-4478-8de3-273cbefcc9a4" />
 
-In the top left corner the name of the loaded program is shown and in the top right corner you can see which data CMM2Profiler has loaded. If you see "Source & Profiler Data" everything is perfect. If you see something like "Source only" or "Profiler Data only", only this part of data has been loaded. If this was your intention, everything is fine. Otherwise, check the file naming.
+In the top left corner the name of the loaded program is shown and in the top right corner you can see which data CMM2Profiler has loaded. If you see "**Source & Profiler Data**" everything is perfect. If you see something like "**Source only**" or "**Profiler Data only**", only this part of data has been loaded. If this was your intention, everything is fine. Otherwise, please check the file naming.
 
 ### The Source Window
 On the left side your source code is shown. Some lines, which are not relevant for performance analysis were removed in the display. Furthermore, a source structure has been added which indents certain parts of the code for easier readability, even though you didn't have this in your original code.
