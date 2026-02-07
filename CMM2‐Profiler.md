@@ -9,7 +9,7 @@ No Problem: The CMM2 Profiler will read either or and still gives you the possib
 
 <img width="800" alt="CMM2Profiler_About" src="https://github.com/user-attachments/assets/ca630745-3238-4303-a7be-5f47ef427a49" />
 
-# Prerequisites
+## Prerequisites
 To use this tool you need your source code and/or a CMM2 Profiler log that you recorded with this version of your source code. Please don't use older logs with already modified code, because the Profiler reference the source with line numbers, which will most likely not match with changed code.
 
 To use the profiler on a CMM2 you have to activate it, run your code and finally save the log file to disk. Assume you are in front of your CMM2 machine and it is waiting for input.
@@ -25,14 +25,35 @@ Line 5 is not really necessary, but the Profiler consumes approx. 5% of the perf
 
 Now you are ready for analyzing.
 
-# The Main Screen
+## The Main Screen
 CMM2 Profiler opens with the main command center. Almost everything can be controlled in this window.
 
 To start a session, just open the profiler log or the main file of your source with the File-Menu. Both file names should only differ in suffix ".bas" and ".csv". Then the CMM2 Profiler will load all available data automatically and present it in the main window.
 
 <img width="1181" alt="CMM2Profiler_Main" src="https://github.com/user-attachments/assets/a07ec356-92e4-4478-8de3-273cbefcc9a4" />
 
-# Download
+In the top left corner the name of the loaded program is shown and in the top right corner you can see which data CMM2Profiler has loaded. If you see "Source & Profiler Data" everything is perfect. If you see something like "Source only" or "Profiler Data only", only this part of data has been loaded. If this was your intention, everything is fine. Otherwise, check the file naming.
+
+### The Source Window
+On the left side your source code is shown. Some lines, which are not relevant for performance analysis were removed in the display. Furthermore, a source structure has been added which indents certain parts of the code for easier readability, even though you didn't have this in your original code.
+
+Include files and functions/subs can be folded by clicking on the small arrows in front of those lines.
+
+The unit of the time column can be changed to suit your needs. Just select the unit in the "Source Time" section of the command tablet.
+
+### The Function Window
+On the right side all found functions and subs are listed. Functions and subs come with their own aggregated Profiler data.
+
+You can sort each column by clicking repeatedly on the column head until you reached the sequence you want.
+
+If you click directly on a function/sub name, the source window jumps to that function and the command table provides some extra buttons "Ref #??" to jump to function/sub calls in the source. This way you can easily move in the source and analyze a specific function or sub.
+
+You can configure the time unit for the function list independently from the source window in the "Function Time" section of the command tablet.
+
+### The Command Tablet
+The command tablet is the area below the source window. All interactive commands are located here.
+
+## Download
 CMM2 Profiler is written in Java and requires a JRE 17 or higher. All other dependencies are included in the zip
 
 Download: [CMM2Profiler_0.4.zip](https://github.com/user-attachments/files/25150986/CMM2Profiler_0.4.zip)
