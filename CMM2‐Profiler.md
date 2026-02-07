@@ -32,5 +32,9 @@ To start a session, just open the profiler log or the main file of your source w
 
 <img width="1181" alt="CMM2Profiler_Main" src="https://github.com/user-attachments/assets/a07ec356-92e4-4478-8de3-273cbefcc9a4" />
 
-#Download
+# Download
+CMM2 Profiler is written in Java and requires a JRE 17 or higher. All other dependencies are included in the zip
 
+Download: [CMM2Profiler.zip](https://github.com/grimm-git/CMM2Profiler/files/14921515/CMM2Profiler.zip)
+
+Unpack the archive in a convenient location. You will find the batch file to start in the folder "\bin".
