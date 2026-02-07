@@ -11,4 +11,4 @@ No Problem: The CMM2 Profiler will read either or and still gives you the possib
 
 # The Main Screen
 CMM2 Profiler opens with the main command center. Almost everything can be controled in this window.
-<img width="1181"alt="CMM2Profiler_Main" src="https://github.com/user-attachments/assets/a07ec356-92e4-4478-8de3-273cbefcc9a4" />
+<img width="1181" alt="CMM2Profiler_Main" src="https://github.com/user-attachments/assets/a07ec356-92e4-4478-8de3-273cbefcc9a4" />
