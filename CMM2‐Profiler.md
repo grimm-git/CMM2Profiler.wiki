@@ -56,8 +56,6 @@ The command tablet is the area below the source window. All interactive commands
 ## Download
 CMM2 Profiler is written in Java and requires a JRE 17 or higher. All other dependencies are included in the zip
 
-Download: [CMM2Profiler_0.4.zip](https://github.com/user-attachments/files/25150986/CMM2Profiler_0.4.zip)
+Download: [CMM2Profiler_0.4.1.zip](https://github.com/user-attachments/files/25348196/CMM2Profiler_0.4.1.zip)
 
 Unpack the archive in a convenient location. You will find the batch file to start in the folder "\bin".
-
-
