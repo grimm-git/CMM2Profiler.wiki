@@ -9,6 +9,13 @@ Since then I spent some time to program small games in BASIC. Below you will fin
 
 My biggest reward would be, if one of you get inspired for own projects by my work.
 
+### [CMM2 Assembler Suite](https://github.com/grimm-git/CMM2Assembler/wiki/CMM2-Assembler-Suite)
+<img width="500" alt="as bas" src="https://github.com/user-attachments/assets/edbe0a55-1cf6-4839-bc00-239b5068d5b1" />
+
+A working assembler suite to assemble ARM Thumb/Thumb-2 code directly on the Color Maximite 2. It comes with an disassembler and some converter tools. Last but not least an include file with the MMBasic API is included as well, so so the API can directly be used in your assembler CSUBs.
+
+- [source code in Git repository](https://github.com/grimm-git/CMM2Assembler)
+
 ### [CMM2 Profiler](https://github.com/grimm-git/CMM2Profiler/wiki/CMM2%E2%80%90Profiler)
 <img width="240" alt="CMM2 Profiler" src="https://github.com/grimm-git/CMM2Profiler/assets/145220882/b8c43c94-4e96-478c-97a0-3612c3b10f48" />
 
