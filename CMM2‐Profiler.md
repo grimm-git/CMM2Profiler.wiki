@@ -50,16 +50,20 @@ If you click directly on a function/sub name, the source window jumps to that fu
 
 You can configure the time unit for the function list independently from the source window in the "Function Time" section of the command tablet.
 
+### The Command Tablet
+The command tablet is the area below the source window. All interactive commands are located here.
+
+The Analyzer buttoin starts the CMM2 Profiler Analyzer.
+
 ### The Analyzer
 The Analyzer is a tool to analyze certain aspects of the source code and give hints how the performance could be improved.
+
 <img width="800" alt="CMM2 Profiler Analyzer" src="https://github.com/user-attachments/assets/e276d556-46be-449e-867e-0f92ba4ed5b9" />
 
 On the left side you see the available reports. Generate a report by clicking on it. It will then apear in the right part of the window.
 
 To search something in the current report, you can use the search field above the report. It is a full text search. With Enter you jump to the next found element.
 
-### The Command Tablet
-The command tablet is the area below the source window. All interactive commands are located here.
 
 ## Download
 CMM2 Profiler is written in Java and requires a JRE 17 or higher. All other dependencies are included in the zip
