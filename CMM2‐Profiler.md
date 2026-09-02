@@ -56,7 +56,7 @@ The command tablet is the area below the source window. All interactive commands
 The Analyzer buttoin starts the CMM2 Profiler Analyzer.
 
 ### The Analyzer
-The Analyzer is a tool to analyze certain aspects of the source code and give hints how the performance could be improved.
+The Analyzer is a tool to analyze certain aspects of the source code and give hints how the performance could be improved. The Analyzer based only on the source code. That means it works as well, if you don't have any profiler data.
 
 <img width="800" alt="CMM2 Profiler Analyzer" src="https://github.com/user-attachments/assets/e276d556-46be-449e-867e-0f92ba4ed5b9" />
 
