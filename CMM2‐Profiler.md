@@ -68,6 +68,6 @@ To search something in the current report, you can use the search field above th
 ## Download
 CMM2 Profiler is written in Java and requires a JRE 17 or higher. All other dependencies are included in the zip
 
-Download: [CMM2Profiler_0.4.1.zip](https://github.com/user-attachments/files/25348196/CMM2Profiler_0.4.1.zip)
+Download: [CMM2Profiler_0.7.zip](https://my.hidrive.com/lnk/Yx2Bb2oqb)
 
 Unpack the archive in a convenient location. You will find the batch file to start in the folder "\bin".
