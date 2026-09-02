@@ -62,7 +62,7 @@ The Analyzer is a tool to analyze certain aspects of the source code and give hi
 
 On the left side you see the available reports. Generate a report by clicking on it. It will then apear in the right part of the window.
 
-To search something in the current report, you can use the search field above the report. It is a full text search. With Enter you jump to the next found element.
+To search something in the current report, you can use the search field above the report. It is a full text search. With ENTER you jump to the next found element.
 
 
 ## Download
