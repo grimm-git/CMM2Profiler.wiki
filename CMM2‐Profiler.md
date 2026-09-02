@@ -30,7 +30,7 @@ CMM2 Profiler opens with the main command center. Almost everything can be contr
 
 To start a session, just open the profiler log or the main file of your source with the File-Menu. Both file names should only differ in suffix ".bas" and ".csv". Then the CMM2 Profiler will load all available data automatically and present it in the main window.
 
-<img width="1181" alt="CMM2Profiler_Main" src="https://github.com/user-attachments/assets/a07ec356-92e4-4478-8de3-273cbefcc9a4" />
+<img width="1181" height="665" alt="mainwindow" src="https://github.com/user-attachments/assets/ded1da4f-4a41-41e5-a045-0aec4c27c0b1" />
 
 In the top left corner the name of the loaded program is shown and in the top right corner you can see which data CMM2Profiler has loaded. If you see "**Source & Profiler Data**" everything is perfect. If you see something like "**Source only**" or "**Profiler Data only**", only this part of data has been loaded. If this was your intention, everything is fine. Otherwise, please check the file naming.
 
